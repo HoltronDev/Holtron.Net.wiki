@@ -1,1 +1,1 @@
-In the pages under this section you can find some of the Benchmark results we've had.
+Benchmarks have been posted in their separate pages due to their length.
