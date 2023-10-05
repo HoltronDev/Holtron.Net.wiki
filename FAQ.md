@@ -1,0 +1,2 @@
+### What happened to NetBigInteger?
+`NetBigInteger` was created a long time ago. After we removed some of the old encryption algorithms, it was no longer being used. We also ran some benchmarks comparing `NetBigInteger` against `BigInteger` from the .NET library, and `BigInteger` was faster in almost every case. So we decided to remove it completely and any future usage should use `BigInteger`.
